@@ -18,6 +18,19 @@ Om aan de eisen en wensen te kunnen voldoen van de gebruiker, heb ik mijn doelgr
 Na het zoeken van de gewenste locatie, de gedropte tags/profielen zien en het achterlaten van jouw eigen tag/profiel op de desbetreffende locatie. 
 
 ## Linting
+Als lint maak ik gebruik van eslint, omdat deze na onderzoek één van de betere naar voren kwam. Door de populariteit is er veel informatie over te vinden en ook de setup vond ik erg handig! Door de code, 
+>./node_modules/.bin/eslint
+kan je aan de hand van enkele vragen in de terminal een start maken met de configuratie van het lint. Ook vond ik guides op het internet, maar vaak stonden hier heel wat regels in, die ik mijzelf niet snel zie gebruiken. 
+
+De volgende rules heb ik zelf handmatig nog toegevoegd, deze leken mij handig:
+* indent: ["error", 4], 
+//Hiermee zorg ik ervoor dat er altijd 4 spaties worden gehanteerd, zodat code duidelijk is en blijft. Echter geeft dit nog wel eens conflict met de extensie beautify. 
+
+* quotes: ["error", "double"], 
+// Hiermee zorg ik ervoor dat er zoveel mogelijk wordt gewerkt met dubbele quotes om consistent te blijven in mijn code. 
+
+* semi: ["error", "always"] 
+//Hiermee zorg ik dat ik lijn codes altijd afsluit met een semicolon. Het is regelmatig gebeurd dat ik een error kreeg, doordat ik een semicolon mistte. 
 
 ## Extensions
 In VSCode maak ik geen gebruik van een kleurschema, omdat ik eigenlijk de standaard wel prima vind en inmiddels eraan gewend ben. Daarentegen maak ik wel gebruik van bepaalde extensies om het coderen ten goede te komen: 
