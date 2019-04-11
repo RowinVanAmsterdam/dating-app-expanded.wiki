@@ -33,6 +33,19 @@ Status: Behaald, ik heb absoluut nieuwe dingen ontdekt en ik begrijp ook wat ik 
 
 ## Korte reflecties van het team
 ### Roy
+Tijdens het team gedeelte moesten wij als een groep van drie leerlingen een dating-app opleveren. Samen met Lien en Rowin hebben wij onze concepten samen gevoegd tot een zowaar geweldig idee. Deze periode bestond uit twee weken. Voor deze twee weken heb ik verschillende individuele opdrachten moeten maken. Zelf heb ik dit niet op tijd afgekregen waardoor dit dus in conflict liep met het groep gedeelte. Het moment wanneer je dus achter loopt en je een groep’s proces ingaat is niet fijn. Ik moest dus als een malle mijn eigen individuele opdracht afkrijgen. Ik kreeg dus de feedback over mijn individuele opdracht de week voordat we werden ingedeeld in groepjes. Na dit gesprek wist ik dat de aankomende twee weken erg zwaar gingen worden.
+
+zoals in elk team loop je wel eens tegen moeilijkheden aan. Ook was dat hier het geval. Tijdens de laatste les van Project werden de groepjes verdeelt en werd er dus besproken hoe en wat er moest gedaan worden. Ik kwam samen in een groep met Lien, Rowin en Ciro. Al snel kwamen wij erachter dat Ciro gestopt was met dit blok en waren we dus nog maar met ze drieën over. Daarin tegen hadden we ook nog twee back-end herkansers in ons groepje die hun opdracht nog niet volledig af hebben. Deze konden we dus moeilijk toevoegen aan het project dat wij hadden gekozen om in verder te gaan werken.
+
+In de eerste week ging het voor mij gevoel een beetje stug en zwaar. De communicatie liep niet helemaal lekker en we zagen elkaar bijna nooit. Denk dat ik ook wel erg in me hoofd zat met dat we maar met ze drieën waren en dat ik nog aardig achterliep met mijn eigen opdracht.
+
+Uiteindelijk heb ik mijn opdracht afgekregen en heb ik deze kunnen toevoegen in het gezamenlijke project. De communicatie ging ook steeds beter, vond het soms nog wel jammer dat we niet altijd bij elkaar konden komen bijvoorbeeld op school. Omdat je soms tegen problemen aanloopt waar je beter samen naar kan kijken dan via twee verschillende laptop schermen beide aan de andere kant van Nederland. Maar dit maakte opgegeven moment ook niet heel veel meer uit.
+
+In week twee hebben wij als groep wel eigenlijk elke dag zitten praten in de groep op slack. Dit voelde erg fijn er werd ook snel gereageerd en iedereen was lekker met zijn eigen ding bezig. Nu kreeg ik wel echt het gevoel alsof we met een groep bezig waren.
+
+Tijdens het proces van alle verschillende opdrachten in één project stoppen is er voor mijn gevoel niet veel fout gegaan. Het was wel even mijn gedachten omzetten omdat ik op een hele andere manier codeerde in mijn opdracht dan in het project waar we in bezig waren. Maar uiteindelijk is dit toch gelukt en ben ik blij met het eind resultaat.
+
+Al met al vind ik dit een geslaagd project en hebben wij het uiterste eruit kunnen halen. Op wat kleine tegenslagen na vond ik het gezellig en leuk om met dit groepje samen te werken.
 ### Lien
 ### Rowin 
 Het project is alweer zo goed als afgelopen en daarom reflecteer ik nog even terug op deze periode. Ik ben zeer tevreden over het verloop van dit project, ondanks dat ik zeker ook momentjes heb gehad dat ik even mijn laptop moest dichtklappen en mijn gedachte ergens anders op moest zetten. Anders zou ik echt gek worden. Niet altijd gedaan, omdat je toch ook weet dat de deadline eraan komt en je geen stap verder komt. Menigmaal in een tunnelvisie gezeten. Dit had ik door doordat ik er zelf niet uitkwam, het vervolgens binnen de slack groep of aan anderen vroeg en het antwoord/oplossing zo voor de hand lag. 
