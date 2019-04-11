@@ -9,20 +9,23 @@ En na onze mening, mag het resultaat er wezen en zijn wij erg trots op wat we he
 Live weergave: [Match Tag](https://match-tag.herokuapp.com/)
 
 ### Screenshots: 
+![Index Match Tag](https://66.media.tumblr.com/38157a84b79b17e2c5b0cb44f89266b7/tumblr_ppte7ax32h1xh4pqfo3_400.png)
+![Game list Match Tag](https://66.media.tumblr.com/506a7c3fc5bf4dbea20c977195e21543/tumblr_ppte7ax32h1xh4pqfo2_400.png)
+![Dropped tags Match Tag](https://66.media.tumblr.com/6ea18f5bdfbb70fc72da22396d39aa01/tumblr_ppte7ax32h1xh4pqfo1_400.png)
 
 ## Error's, merge conflicten en meer problemen
 Uiteraard hadden ook wij als team de nodige error's en conflicten tijdens mergen. De eerste week zijn vooral aan de slag gegaan met het uitbouwen van de eigen features. Uiteindelijk moesten deze features natuurlijk één worden en dat gaf wel de nodige conflicten. 
 
 De afspraak was diegene die een pull request aanmaakt, zou ook mergen en dus eventueel ook het conflict oplossen. Wanneer het kon, zijn de conflicten via de webpagina van GitHub zelf opgelost. Echter zijn er ook conflicten voorbij gekomen, die niet op te lossen waren via GitHub zelf. Hiervoor was de terminal benodigd. Omdat dit wat fout gevoeliger is en wat meer gepriegel is er in deze situatie gebruik gemaakt van de handige functionaliteit in VSCode. GitHub geeft per stap aan wat er gedaan moet worden om het conflict op te lossen, doe je dit in de terminal van VSCode, dan krijg je in de code editor gekleurde stuk codes. Waarna je kan kiezen welk stuk je wil behouden. Erg handige tool en om die reden ook meerdere malen kunnen gebruiken. 
 
-## Niet behaalde 
-
 ## Leerdoelen 
 ### Roy
 > Genoeg kennis opdoen om dit mee te nemen naar de stage periode en in praktijk te kunnen brengen. 
 
-Status: Behaald, 
+Status: Behaald, ik denk zeker dat ik deze kennis mee kan nemen. Ik heb nu een goede kijk op de basis en hoop dit straks ook in praktijk te kunnen gaan gebruiken.
+
 ### Lien
+
 ### Rowin
 > Begrijpen hoe functionaliteiten werken, zodat ik mijzelf kan uitdagen met iets wat ik vooraf niet had gedacht te kunnen maken. 
 
