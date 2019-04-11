@@ -31,7 +31,7 @@ Per feature, aanpassing of fix wordt een nieuwe branch gemaakt, die afgetakt wor
 Om consistent te blijven is er voor gekozen om met ES5 te werken.
 
 ### Template Engine
-Ejs, twee van de drie leden werkte hier al mee. De repository waarin de features ingebouwd gingen worden, maakte al gebruik van ejs. Ook is er voor ejs gekozen, omdat de aandacht dan niet zozeer hoeft te gaan naar het opnieuw leren van werking van de template engine, maar meer naar het bouwen van (nieuwe) functionaliteiten. 
+EJSs, twee van de drie leden werkte hier al mee. De repository waarin de features ingebouwd gingen worden, maakte al gebruik van EJS. Ook is er voor EJS gekozen, omdat de aandacht dan niet zozeer hoeft te gaan naar het opnieuw leren van werking van de template engine, maar meer naar het bouwen van (nieuwe) functionaliteiten. 
 
 ### Benamingen 
 #### Branches 
