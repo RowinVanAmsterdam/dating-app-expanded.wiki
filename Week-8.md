@@ -25,6 +25,9 @@ De afspraak was diegene die een pull request aanmaakt, zou ook mergen en dus eve
 Status: Behaald, ik denk zeker dat ik deze kennis mee kan nemen. Ik heb nu een goede kijk op de basis en hoop dit straks ook in praktijk te kunnen gaan gebruiken.
 
 ### Lien
+>Theorie begrijpen en kunnen toepassen (sub leerdoel voor dit project was het deployen van de applicatie)
+
+Status: Behaald, ik begrijp nu meer wat ik doe en kan dit ook beter toepassen. In die zin ben ik zeker gegroeid. En het deployen van de applicatie is mij ook gelukt!
 
 ### Rowin
 > Begrijpen hoe functionaliteiten werken, zodat ik mijzelf kan uitdagen met iets wat ik vooraf niet had gedacht te kunnen maken. 
@@ -46,7 +49,16 @@ In week twee hebben wij als groep wel eigenlijk elke dag zitten praten in de gro
 Tijdens het proces van alle verschillende opdrachten in één project stoppen is er voor mijn gevoel niet veel fout gegaan. Het was wel even mijn gedachten omzetten omdat ik op een hele andere manier codeerde in mijn opdracht dan in het project waar we in bezig waren. Maar uiteindelijk is dit toch gelukt en ben ik blij met het eind resultaat.
 
 Al met al vind ik dit een geslaagd project en hebben wij het uiterste eruit kunnen halen. Op wat kleine tegenslagen na vond ik het gezellig en leuk om met dit groepje samen te werken.
+
 ### Lien
+Het eind is in zicht en om het goed af te sluiten reflecteer ik nog even op wat wij de laatste paar weken zoal hebben gedaan. Over het project ben ik zeer tevreden, we hebben als een van de kleinere teams toch een applicatie kunnen neerzetten. Daar ben ik zeker trots op.
+
+De eerste week liep voor mijn gevoel van stroefjes en dacht ik gaat dit nog goed komen, maar naar mate we verder waren en elkaar beter leerde kennen ging het steeds beter. En gingen we echt als een speer.
+
+Samenwerken in github, pull request maken en reviewen, in terminal van branches veranderen etc vond ik best eng en lastig aan het begin. Maar naarmate ik dit deed werd terminal best comfortabel om in te werken en heb ik zelfs daaruit onze applicatie gedeployed. Wat ik voor dit blok nooit zou durven, heb ik hier kunnen doen. De sfeer was dan ook super! Je kon gewoon fouten maken/nieuwe dingen uitproberen. En vragen stellen, dit is voor mij nogal een ding.
+
+Conclusie: Top team om mee samen te werken en ik heb veel van hen kunnen leren. En ik durfde ook vragen te stellen, dus in die zin ben ik ook gegroeid. Meer dan dit kun je eigenlijk niet wensen en ben ik zeker blij met het eindresultaat!
+
 ### Rowin 
 Het project is alweer zo goed als afgelopen en daarom reflecteer ik nog even terug op deze periode. Ik ben zeer tevreden over het verloop van dit project, ondanks dat ik zeker ook momentjes heb gehad dat ik even mijn laptop moest dichtklappen en mijn gedachte ergens anders op moest zetten. Anders zou ik echt gek worden. Niet altijd gedaan, omdat je toch ook weet dat de deadline eraan komt en je geen stap verder komt. Menigmaal in een tunnelvisie gezeten. Dit had ik door doordat ik er zelf niet uitkwam, het vervolgens binnen de slack groep of aan anderen vroeg en het antwoord/oplossing zo voor de hand lag. 
 
