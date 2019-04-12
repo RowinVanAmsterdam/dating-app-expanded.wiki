@@ -28,7 +28,7 @@ De master branch wordt gemerged of aan gewerkt. De master branch wordt afgetakt 
 Per feature, aanpassing of fix wordt een nieuwe branch gemaakt, die afgetakt wordt van de develop branch. Nadat het klaar is, wordt er een pull request aangemaakt. Deze moet eerst door een ander teamlid worden gereviewed, voordat de branch gemerged mag worden met de develop. Dit geeft wat extra zekerheid, omdat de code herzien wordt. 
 
 ### ECMAScript
-Om consistent te blijven is er voor gekozen om met ES5 te werken.
+Om consistent te blijven is er voor gekozen om met ES5 te werken. Zo werkte wij de eerdere weken al in ES5 en hoefde de code om die reden niet aan te passen. We maakte bijvoorbeeld geen gebruik van arrow functions. 
 
 ### Template Engine
 EJS, twee van de drie leden werkte hier al mee. De repository waarin de features ingebouwd gingen worden, maakte al gebruik van EJS. Ook is er voor EJS gekozen, omdat de aandacht dan niet zozeer hoeft te gaan naar het opnieuw leren van werking van de template engine, maar meer naar het bouwen van (nieuwe) functionaliteiten. 
