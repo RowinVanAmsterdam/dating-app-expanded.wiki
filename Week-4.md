@@ -48,6 +48,39 @@ Officieel zit dit al standaard in VSCode, waardoor je het niet zelf hoeft te ins
 Hetzelfde eigenlijk als Intellisense maar nu specifiek voor CSS classes. Classes worden tijdens het typen aangevuld met classes die jij hebt aangemaakt in je folder structuur of files die je aan de css file heb gelinked.
 
 ## Usability Test
+Om tot een goede gebruikerservaring te komen binnen de applicatie, heb ik een usability test opgesteld en uitgevoerd met Stephan Kop. 
+
+### Test
+#### Inleiding
+Je gaat met gebruik van Match Tag proberen om een potentiële partner te vinden. Dit doe je door een persoonlijk profiel aan te maken en een zoekprofiel (met eisen/wensen van de partner).
+Vraag je af waar jij jouw mogelijke partner zou kunnen tegenkomen en navigeer naar de desbetreffende locatie om in vervolg mogelijk een connectie te krijgen met diegene.
+
+#### Context waarin je je bevindt
+* Single en opzoek naar een relatie
+* Locatie: thuis, maar van plan om naar een locatie te gaan waar jouw interesses liggen
+
+#### Uit te voeren taken
+1. Je staat open voor een nieuwe partner in je leven, hiervoor ga je Match Tag gebruiken. Maak een profiel aan.
+> √
+2. Vind een tag van een gebruiker en zorg voor de eerste connectie met hem of haar.
+> √
+3. Zorg dat jouw profiel vindbaar wordt voor andere gebruikers.
+> √
+4. Zorg ervoor dat je meer tags vindt zonder de locatie te verlaten.
+> √
+
+#### Vragen na uitvoer:
+1. Welke informatie zou je willen weten om iemand als potentiële partner te kunnen benoemen/beoordelen ?
+> Absoluut een foto, hoe slecht het ook klinkt, maar dat is toch hetgeen wat best belangrijk is. Het hoeft daarentegen niet meteen de enige informatie te zijn, dus geen vleeskeuring. Daarnaast vind ik het ook wel belangrijk om iets te lezen over zijn/haar, zodat je meteen weet hoe serieus ze het gebruik van de app neemt.
+
+2. Is de huidige weergave (radar) duidelijk te begrijpen waar/hoe tags te vinden zijn ? Of zie je liever een Google Maps achtige interface.
+> Dit vind ik juist wel een leuke gimmick. Ik denk dat als je naar iets van Google Maps achtig gaat, het al snel meer lijkt op een navigatie app, dan daadwerkelijk een app om mensen te vinden. Het zou wel iets specifieker kunnen, in de zin van: je ziet op welke locatie je ben. 
+
+3. Zijn er bepaalde gegevens bij het aanmaken van jouw persoonlijke tag, die je liever niet openbaar zou willen hebben ?
+> Ik zou het ongemakkelijk vinden als je gematched word met bekenden. Zoals Tinder dat bijvoorbeeld heeft, dat je je Facebook vrienden soms voorbij ziet komen. Gegevens is misschien ook wel een breed begrip, maar wellicht mijn volledige naam niet. Zodat ze me niet direct op Social Media kunnen vinden, dus alleen een voornaam. 
+
+#### Op- en aanmerkingen:
+Leuk idee! Het verschil tussen het aanmaken van een eigen tag en een zoek tag was niet direct duidelijk, dus dit zou ik anders noemen of visueel anders maken. Ook karaktereigenschappen vind ik niet echt een goed punt om te beoordelen of filteren of iemand diegene is waar jij opzoek naar ben. Dit is ook best wel iets wat breed kan zijn. Verder denk ik best wel dat dit een leuke maar vooral een app is die verschilt van andere bekende apps. 
 
 ## Requirements list 
 * Locatie gebaseerde (externe) API 
