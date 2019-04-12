@@ -31,7 +31,9 @@ Per feature, aanpassing of fix wordt een nieuwe branch gemaakt, die afgetakt wor
 Om consistent te blijven is er voor gekozen om met ES5 te werken. Zo werkte wij de eerdere weken al in ES5 en hoefde de code om die reden niet aan te passen. We maakte bijvoorbeeld geen gebruik van arrow functions. 
 
 ### Template Engine
-EJS, twee van de drie leden werkte hier al mee. De repository waarin de features ingebouwd gingen worden, maakte al gebruik van EJS. Ook is er voor EJS gekozen, omdat de aandacht dan niet zozeer hoeft te gaan naar het opnieuw leren van werking van de template engine, maar meer naar het bouwen van (nieuwe) functionaliteiten. 
+Met EJS is het vrij eenvoudig, het is net als HTML, maar met Javascript erin. En het is gemakkelijker om samen te werken met anderen die nog niet eerder met EJS hebben gewerkt, PUG heeft een grotere leercurve. Iedereen die met HTML en Javascript kan werken, kan als ware gemakkelijk in EJS stappen. 
+
+Dus uiteindelijk hebben wij gekozen om met EJS verder te gaan werken, het is wat gemakkelijker te gebruiken dan PUG. PUG is wat uitgebreider en bied functies die wij niet zouden gaan gebruiken. Daarnaast, zou EJS wat minder foutgevoelig zijn dan bijvoorbeeld PUG. 
 
 ### Benamingen 
 #### Branches 
